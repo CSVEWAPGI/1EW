@@ -1,0 +1,19 @@
+*{
+font-family:;
+margin: 0 auto;
+padding: 0
+}
+
+header{
+border: 2px dashed;
+text-align: center;
+margin-top: 10px;
+background-color: rgb(245, 245, 220);
+color:blue;
+width: 500px;
+}
+
+body{
+background-image: url(IMG/snow.png); 
+background-size: cover;   
+}
