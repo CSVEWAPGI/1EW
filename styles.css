@@ -17,3 +17,14 @@ body{
 background-image: url(IMG/snow.png); 
 background-size: cover;   
 }
+
+
+div{
+text-align: center;
+margin-top: 50px;
+border: 2px;
+border-style: solid;
+background-color: rgb(245, 245, 220);
+color:blue;
+width: 500px;
+}
