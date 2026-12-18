@@ -1,0 +1,45 @@
+*{
+background-color: rgba(0, 0, 0, 0.13);
+}
+
+
+.Adologo
+{text-align: left;}
+
+
+header
+{
+width: 1920px;  
+margin-top: 10px;
+margin: 0 auto;
+}
+
+nav
+{
+text-align: center;
+}
+
+
+h2
+{
+font-size: 30px;
+
+}
+
+footer
+{
+width: 1920px;  
+margin-top: 40px;
+margin: 0 auto;
+text-align: center;
+}
+
+li
+{
+display: inline; margin: 15px;
+}
+
+section
+{
+text-align: center;
+}

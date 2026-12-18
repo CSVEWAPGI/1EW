@@ -1,0 +1,23 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+color: white;
+}
+
+
+.contenedor
+{
+width: 90vw;
+height: 100vh;
+border: 0.1vw solid black;
+margin: 6vw auto;
+display: flex;
+}
+
+.nombres
+{
+margin: 1vw;
+padding: 0.5vw;  
+background-color: blue;  
+}
